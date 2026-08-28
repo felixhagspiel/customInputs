@@ -51,7 +51,8 @@
 
 .fh-checkbox > [type="checkbox"]:checked + label:before,
 .fh-checkbox > [type="checkbox"]:not(:checked) + label:before {
-  font-family: "FontAwesome";
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
   font-size: 13px;
   text-align: center;
   -webkit-transition: border-color .2s ease-in, background-color .2s ease-in;
